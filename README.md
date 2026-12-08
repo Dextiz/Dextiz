@@ -1,4 +1,4 @@
-<img src="assets/profile-banner.png" alt="Albin � @Dextiz" width="1280">
+<img src="assets/profile-banner.png" alt="Albin (@Dextiz)" width="1280">
 
 I founded [ComFoo](https://comfoo.com/) and build websites, dashboards and automation through [SANDR](https://sandr.se/). Here on GitHub I share side projects, including tools for Old School RuneScape.
 
