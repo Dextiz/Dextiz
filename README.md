@@ -1,8 +1,14 @@
 <img src="assets/profile-banner.png" alt="Albin (@Dextiz), e-commerce, automation and RuneLite tools" width="1280">
 
-I founded [ComFoo](https://comfoo.com/) and build websites, dashboards and automation through [SANDR](https://sandr.se/). On GitHub I share side projects, including tools that bring Old School RuneScape Wiki data into RuneLite.
+I founded [ComFoo](https://comfoo.com/) and build websites, dashboards and automation through [SANDR](https://sandr.se/). I also build RuneLite tools for Old School RuneScape, including Hardcore Worlds replays, skill calculators and in-game monster lookups.
 
 ## Featured projects
+
+### [HCW Kill Cam](https://github.com/Dextiz/hcw-killcam)
+
+[![HCW Kill Cam showing the Obor death replay in RuneLite](assets/hcw-killcam-card.png)](https://github.com/Dextiz/hcw-killcam#obor-demo)
+
+Replay the seven seconds before and after your own Hardcore Worlds death. [Watch the Obor demo](https://github.com/Dextiz/hcw-killcam#obor-demo) or [follow the Plugin Hub submission](https://github.com/runelite/plugin-hub/pull/22118).
 
 ### [NPC Examine Popup](https://github.com/Dextiz/npc-examine-popup)
 
